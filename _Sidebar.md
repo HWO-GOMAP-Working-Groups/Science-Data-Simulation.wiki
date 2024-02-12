@@ -1,4 +1,4 @@
-## [Science Data Simulation Home](https://github.com/HWO-GOMAP-Working-Groups/Communications/wiki)
+## [Science Data Simulation Home](https://github.com/HWO-GOMAP-Working-Groups/Science-Data-Simulation/wiki)
 
 ### Meetings
 * [High-Contrast SG](https://github.com/HWO-GOMAP-Working-Groups/Science-Data-Simulation/wiki/High%E2%80%90Contrast-SG)
