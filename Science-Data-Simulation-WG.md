@@ -10,5 +10,5 @@ AGENDA:
 5. Resource lists (Slack, github), near-term plans, and future meetings (5 minutes - TOM)
 6. Q & A (10 minutes; all)
 
-Meeting presentation is here
+The meeting presentation [is here](https://github.com/HWO-GOMAP-Working-Groups/Science-Data-Simulation/blob/main/HWO_data_simulations_WG_intro_2024Mar05.pdf). 
 
