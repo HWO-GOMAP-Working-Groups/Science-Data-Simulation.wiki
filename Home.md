@@ -15,9 +15,9 @@ Co-Chairs:
 * Jason Tumlinson, STScI
 
 Steering Committee:
-* TBD
+* Each subgroup has its own steering committee
 
 ## Sub-Groups
-* High-Contrast
-* UV
-* Wide-Field Imaging
+* High-Contrast, co-chairs John Krist (JPL) & Bruce Macintosh (UCSC)
+* UV, co-chairs Kevin France (U Colorado) and Sarah Tuttle (U Washington)
+* Wide-Field Imaging, co-chairs Pierre-Olivier Lagage (CEA Saclay, France) and Sangeeta Malhotra (NASA GSFC) 
