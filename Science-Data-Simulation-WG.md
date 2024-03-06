@@ -1,6 +1,6 @@
 This is a pre-pended running record of meeting agendas and notes for the Science Data Simulation WG.
 
-# 2024 March 04
+### 2024 March 04
 First full WG meeting
 AGENDA:
 1. Working group and subgroup co-chair introductions (co-chairs)
