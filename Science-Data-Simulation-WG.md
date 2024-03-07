@@ -1,6 +1,6 @@
 This is a pre-pended running record of meeting agendas and notes for the Science Data Simulation WG.
 
-## 2024
+
 ### 2024 March 04
 First full WG meeting
 AGENDA:
@@ -13,3 +13,4 @@ AGENDA:
 
 The meeting presentation [is here](https://github.com/HWO-GOMAP-Working-Groups/Science-Data-Simulation/blob/main/HWO_data_simulations_WG_intro_2024Mar05.pdf). 
 
+## 2024
