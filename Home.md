@@ -14,8 +14,27 @@ Co-Chairs:
 * Tom Greene, NASA ARC
 * Jason Tumlinson, STScI
 
-Steering Committee:
-* Each subgroup has its own steering committee
+Steering Committees:
+* High Contrast Subgroup: 
+> * Bruce Macintosh
+> * John Krist
+> * Kielan Hoch
+> * Michael Bottom
+> * Avi Mandell
+> * Chris Stark (liason)
+> * Rus Belikov (liason)
+
+* UV Subgroup: 
+> * Kurt Retherford
+> * Julia Roman-Duval
+> * Haeun Chung
+> * Allison Youngblood
+> * Luca Fossati
+> * Jason Tumlinson
+> * Sarah Tuttle
+> * Kevin France
+
+
 
 ## Sub-Groups
 * High-Contrast: co-chairs John Krist (JPL) & Bruce Macintosh (UCSC)
