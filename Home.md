@@ -14,29 +14,39 @@ Co-Chairs:
 * Tom Greene, NASA ARC
 * Jason Tumlinson, STScI
 
-Steering Committees:
-* High Contrast Subgroup: 
-> * Bruce Macintosh
-> * John Krist
-> * Kielan Hoch
-> * Michael Bottom
-> * Avi Mandell
-> * Chris Stark (liason)
-> * Rus Belikov (liason)
-
-* UV Subgroup: 
-> * Kurt Retherford
-> * Julia Roman-Duval
-> * Haeun Chung
-> * Allison Youngblood
-> * Luca Fossati
-> * Jason Tumlinson
-> * Sarah Tuttle
-> * Kevin France
-
-
 
 ## Sub-Groups
-* High-Contrast: co-chairs John Krist (JPL) & Bruce Macintosh (UCSC)
-* UV: co-chairs Kevin France (U Colorado) and Sarah Tuttle (U Washington)
-* Wide-Field Imaging: co-chairs Pierre-Olivier Lagage (CEA Saclay, France) and Sangeeta Malhotra (NASA GSFC) 
+
+### High-Contrast
+Co-chairs: 
+* John Krist (JPL)
+* Bruce Macintosh (UCSC)
+
+Steering Committee:
+ * Bruce Macintosh
+ * John Krist
+ * Kielan Hoch
+ * Michael Bottom
+ * Avi Mandell
+ * Chris Stark (liason)
+ * Rus Belikov (liason)
+
+### UV
+Co-chairs:
+* Kevin France (U Colorado)
+* Sarah Tuttle (U Washington)
+
+Steering Committee:
+ * Sarah Tuttle
+ * Kevin France
+ * Kurt Retherford
+ * Julia Roman-Duval
+ * Haeun Chung
+ * Allison Youngblood
+ * Luca Fossati
+ * Jason Tumlinson
+
+### Wide-Field Imaging
+Co-chairs: 
+* Pierre-Olivier Lagage (CEA Saclay, France)
+* Sangeeta Malhotra (NASA GSFC) 
